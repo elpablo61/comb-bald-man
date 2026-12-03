@@ -1,0 +1,5 @@
+kit/
+kit-mine/
+node_modules/
+output/
+*.log
